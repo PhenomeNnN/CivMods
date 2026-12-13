@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="166" viewBox="0 0 360 166" role="img" aria-label="Infinite Pantheons">
+<defs><radialGradient id="light"><stop stop-color="#ffbb66" stop-opacity=".24"/><stop offset="1" stop-color="#ffbb66" stop-opacity="0"/></radialGradient></defs>
+<path fill="#091e2c" d="M0 0H360V166H0Z"/><path fill="url(#light)" d="M0 0H360V166H0Z"/>
+<g fill="none" stroke="#ffbb66" transform="translate(180 83)">
+<g opacity=".24"><path d="M-174 -77H174V77H-174Z"/><circle r="99"/><circle r="113"/><path d="M-90 0H-160M90 0H160M-152 -6L-146 0L-152 6L-158 0ZM152 -6L146 0L152 6L158 0Z" fill="#ffbb66"/></g>
+<path d="M-83 0L-41 -71H41L83 0L41 71H-41Z" opacity=".8" stroke-width="2"/><circle r="64" stroke-opacity=".35" stroke-dasharray="2 5"/>
+<g color="#ffbb66" stroke-linejoin="round" stroke-linecap="round"><path d="M-55 0C-55 -35 -26 -35 0 0S55 35 55 0S26 -35 0 0S-55 35 -55 0Z" stroke-width="10"/><path d="M-21 -31L0 -47L21 -31M0 37V49M-11 34L-18 44M11 34L18 44" stroke-width="3"/><path d="M-6 -31L0 -37L6 -31L0 -25Z" fill="currentColor" stroke="none"/></g>
+</g></svg>

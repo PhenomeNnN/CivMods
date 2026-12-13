@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+  <InputCategories>
+    <InsertOrIgnore CategoryId="MPG" Name="LOC_MPG_CATEGORY" Visible="1" SortIndex="0"/>
+  </InputCategories>
+  <InputActions>
+    <InsertOrIgnore ActionId="MPG_Resync" Name="LOC_MPG_ACTION" Description="LOC_MPG_HELP" CategoryId="MPG" ContextId="World" LayoutType="PC"/>
+    <InsertOrIgnore ActionId="MPG_Mode" Name="LOC_MPG_MODE" Description="LOC_MPG_MODE_HELP" CategoryId="MPG" ContextId="World" LayoutType="PC"/>
+  </InputActions>
+  <InputActionDefaultGestures>
+    <InsertOrIgnore ActionId="MPG_Resync" Index="0" GestureType="KBMouse" GestureData="LOC_OPTIONS_KEY_CONTROL+LOC_OPTIONS_KEY_ALT+LOC_OPTIONS_KEY_F8"/>
+    <InsertOrIgnore ActionId="MPG_Mode" Index="0" GestureType="KBMouse" GestureData="LOC_OPTIONS_KEY_CONTROL+LOC_OPTIONS_KEY_ALT+LOC_OPTIONS_KEY_F9"/>
+  </InputActionDefaultGestures>
+</GameInfo>

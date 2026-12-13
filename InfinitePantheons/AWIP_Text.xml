@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_AWIP_PICK" Language="en_US" Text="Take bonus again  ·  {1_Num} taken"/>
+    <Row Tag="LOC_AWIP_PICK" Language="ru_RU" Text="Взять бонус  ·  получено {1_Num}"/>
+    <Row Tag="LOC_AWIP_WAIT" Language="en_US" Text="Esc to take just the bonus"/>
+    <Row Tag="LOC_AWIP_WAIT" Language="ru_RU" Text="Esc — взять только бонус"/>
+    <Row Tag="LOC_AWIP_TIP" Language="en_US" Text="Left-click and wait to found your pantheon.[NEWLINE]Right-click or press Esc within 0.5 s of a left-click to take the bonus and keep choosing.[NEWLINE]Click the selected belief above to clear it."/>
+    <Row Tag="LOC_AWIP_TIP" Language="ru_RU" Text="ЛКМ и пауза — основать пантеон.[NEWLINE]ПКМ или Esc в течение 0,5 с после ЛКМ — взять бонус и продолжить выбор.[NEWLINE]Нажмите на выбранное верование вверху, чтобы снять выделение."/>
+  </LocalizedText>
+</GameData>

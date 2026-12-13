@@ -1,0 +1,11 @@
+{
+  "name": "civmods",
+  "private": true,
+  "scripts": {
+    "test": "node tests/district-resources-mp.cjs && node tests/sync-guard.cjs"
+  },
+  "devDependencies": {
+    "fengari": "0.1.4",
+    "fast-xml-parser": "5.3.0"
+  }
+}

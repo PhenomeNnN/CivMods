@@ -1,0 +1,10 @@
+node_modules/
+*.log
+*.sqlite*
+*.Civ6Save
+*.zip
+__pycache__/
+packages/
+.tmp/
+.DS_Store
+Thumbs.db

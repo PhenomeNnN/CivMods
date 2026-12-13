@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_MPG_MODE" Language="ru_RU" Text="Сменить режим Sync Guard"/>
+    <Row Tag="LOC_MPG_MODE_HELP" Language="ru_RU" Text="Переключает режим на этом компьютере между Seamless, Balanced, Strict и Diagnostic."/>
+    <Row Tag="LOC_MPG_MODE" Language="en_US" Text="Switch Sync Guard mode"/>
+    <Row Tag="LOC_MPG_MODE_HELP" Language="en_US" Text="Cycle through Seamless, Balanced, Strict and Diagnostic on this computer."/>
+    <Row Tag="LOC_MPG_CATEGORY" Language="ru_RU" Text="Сетевая синхронизация"/>
+    <Row Tag="LOC_MPG_ACTION" Language="ru_RU" Text="Синхронизировать с хостом"/>
+    <Row Tag="LOC_MPG_HELP" Language="ru_RU" Text="Гость может дважды нажать сочетание для запроса состояния у хоста."/>
+    <Row Tag="LOC_MPG_CATEGORY" Language="en_US" Text="Multiplayer Sync Guard"/>
+    <Row Tag="LOC_MPG_ACTION" Language="en_US" Text="Resync with host"/>
+    <Row Tag="LOC_MPG_HELP" Language="en_US" Text="Clients can press twice to request a resync with the host."/>
+  </LocalizedText>
+</GameData>

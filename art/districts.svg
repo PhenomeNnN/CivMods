@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="166" viewBox="0 0 360 166" role="img" aria-label="Coexistence MP">
+<defs><radialGradient id="light"><stop stop-color="#68dec2" stop-opacity=".24"/><stop offset="1" stop-color="#68dec2" stop-opacity="0"/></radialGradient></defs>
+<path fill="#091e2c" d="M0 0H360V166H0Z"/><path fill="url(#light)" d="M0 0H360V166H0Z"/>
+<g fill="none" stroke="#68dec2" transform="translate(180 83)">
+<g opacity=".24"><path d="M-174 -77H174V77H-174Z"/><circle r="99"/><circle r="113"/><path d="M-90 0H-160M90 0H160M-152 -6L-146 0L-152 6L-158 0ZM152 -6L146 0L152 6L158 0Z" fill="#68dec2"/></g>
+<path d="M-83 0L-41 -71H41L83 0L41 71H-41Z" opacity=".8" stroke-width="2"/><circle r="64" stroke-opacity=".35" stroke-dasharray="2 5"/>
+<g color="#68dec2" stroke-linejoin="round" stroke-linecap="round"><path d="M-49 -1L0 22L49 -1M-49 14L0 37L49 14M-49 29L0 52L49 29M-49 -1L-30 -10M49 -1L30 -10" stroke-width="5"/><path d="M-21 -35L-5 -54L11 -36L6 -8L-11 0Z" fill="currentColor" stroke-width="3"/><path d="M7 2L15 -22L30 -28L31 -12L16 2Z" fill="currentColor" stroke-width="3"/><path d="M-5 -52L-11 -29L-8 -3M-11 -29L9 -35" stroke="#10313d" stroke-width="3"/></g>
+</g></svg>

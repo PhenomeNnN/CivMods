@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="166" viewBox="0 0 360 166" role="img" aria-label="Sync Guard">
+<defs><radialGradient id="light"><stop stop-color="#85cdff" stop-opacity=".24"/><stop offset="1" stop-color="#85cdff" stop-opacity="0"/></radialGradient></defs>
+<path fill="#091e2c" d="M0 0H360V166H0Z"/><path fill="url(#light)" d="M0 0H360V166H0Z"/>
+<g fill="none" stroke="#85cdff" transform="translate(180 83)">
+<g opacity=".24"><path d="M-174 -77H174V77H-174Z"/><circle r="99"/><circle r="113"/><path d="M-90 0H-160M90 0H160M-152 -6L-146 0L-152 6L-158 0ZM152 -6L146 0L152 6L158 0Z" fill="#85cdff"/></g>
+<path d="M-83 0L-41 -71H41L83 0L41 71H-41Z" opacity=".8" stroke-width="2"/><circle r="64" stroke-opacity=".35" stroke-dasharray="2 5"/>
+<g color="#85cdff" stroke-linejoin="round" stroke-linecap="round"><circle r="30" stroke-width="4"/><ellipse rx="14" ry="30" stroke-width="3"/><path d="M-29 0H29M-24 16Q0 10 24 16M-24 -16Q0 -10 24 -16" stroke-width="3"/><path d="M-49 -4A49 49 0 0 1 36 -33L39 -49M39 -32L22 -32M49 4A49 49 0 0 1 -36 33L-39 49M-39 32L-22 32" stroke-width="7"/></g>
+</g></svg>

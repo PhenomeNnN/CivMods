@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context Name="MPG_Network" Style="FontNormal16">
+  <Grid ID="Notice" Anchor="C,T" Offset="0,110" Size="610,48" Style="CityPanelSlotGrid" Hidden="1" ConsumeMouse="0">
+    <Label ID="Message" Anchor="C,C" Style="FontNormal16" Color0="255,243,210,255" WrapWidth="590" ConsumeMouse="0"/>
+  </Grid>
+</Context>

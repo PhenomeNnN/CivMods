@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="85993cb4-1751-405e-822b-015fa6ab4d29" version="1">
+<Mod id="85993cb4-1751-405e-822b-015fa6ab4d29" version="2">
   <Properties>
     <Name>Infinite Pantheons — Pantheon Exploit Restored / Бесконечные пантеоны</Name>
-    <Description>Take a bonus repeatedly before founding your pantheon. Right-click Found Pantheon or left-click and press Esc within half a second. Left-click and wait to finish. Free settlers and builders require Gathering Storm rules. Disable Pantheon Exploit Hotfix and competing pantheon choosers.
+    <Description>1.1 • Hold Ctrl and left-click Found Pantheon to take one bonus per click. Release Ctrl and click to finish. Supports base rules, Gathering Storm and Prehistoric Era. Disable Pantheon Exploit Hotfix and other chooser replacements.
 
-Получайте бонусы до окончательного выбора пантеона. ПКМ по кнопке основания или ЛКМ и сразу Esc. Для окончательного выбора нажмите ЛКМ и подождите полсекунды. Бесплатные поселенцы и строители доступны в правилах Gathering Storm. Отключите старый хотфикс и другие замены окна пантеона.</Description>
+Зажмите Ctrl и нажимайте «Основать этот пантеон». Один клик даёт один бонус. Для завершения отпустите Ctrl и нажмите ещё раз. Поддерживаются базовые правила, Gathering Storm и Prehistoric Era. Отключите старый хотфикс и другие замены окна пантеона.</Description>
     <Authors>Affectwave</Authors>
     <CompatibleVersions>1.2,2.0</CompatibleVersions>
     <AffectsSavedGames>1</AffectsSavedGames>
@@ -14,10 +14,9 @@
   </Blocks>
   <InGameActions>
     <UpdateDatabase id="AWIP_Rewards">
-      <Properties><LoadOrder>900000</LoadOrder></Properties>
+      <Properties><LoadOrder>100000002</LoadOrder></Properties>
       <File>AWIP_Rewards.sql</File>
     </UpdateDatabase>
-    <UpdateText id="AWIP_Labels"><File>AWIP_Text.xml</File></UpdateText>
     <AddGameplayScripts id="AWIP_Gameplay"><File>AWIP_Gameplay.lua</File></AddGameplayScripts>
     <ReplaceUIScript id="AWIP_Pantheon">
       <Properties>
@@ -29,7 +28,6 @@
   </InGameActions>
   <Files>
     <File>AWIP_Rewards.sql</File>
-    <File>AWIP_Text.xml</File>
     <File>AWIP_Gameplay.lua</File>
     <File>AWIP_Chooser.lua</File>
   </Files>

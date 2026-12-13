@@ -56,3 +56,32 @@ WHERE b.BeliefClassType = 'BELIEF_CLASS_PANTHEON'
   AND m.SubjectRequirementSetId = 'PLAYER_HAS_PANTHEON_REQUIREMENTS'
   AND m.OwnerRequirementSetId IS NULL
   AND (d.CollectionType = 'COLLECTION_OWNER' OR d.CollectionType GLOB 'COLLECTION_PLAYER_*');
+
+-- Only bonus clicks get these extra grants. Never alter normal founding.
+-- In Prehistoric Era, a shared one-time marker would suppress later builders.
+-- Choose one civilian per click instead, without touching that marker.
+DELETE FROM AWIP_Rewards
+WHERE BeliefType = 'BELIEF_FERTILITY_RITES'
+  AND ModifierId IN ('PR_FRIT_SET_MARK','PR_FRIT_GRANT_TRIBES','PR_FRIT_GRANT_BUILDER');
+
+CREATE TEMP TABLE AWIP_Civilians (BeliefType TEXT, UnitType TEXT);
+INSERT INTO AWIP_Civilians VALUES
+  ('BELIEF_RELIGIOUS_SETTLEMENTS','UNIT_SETTLER'),
+  ('BELIEF_FERTILITY_RITES','UNIT_BUILDER');
+INSERT INTO AWIP_Civilians SELECT 'BELIEF_FERTILITY_RITES','UNIT_PR_TRIBESPERSON'
+WHERE EXISTS (SELECT 1 FROM Modifiers WHERE ModifierId='PR_FRIT_GRANT_TRIBES');
+DELETE FROM AWIP_Civilians
+WHERE NOT EXISTS (SELECT 1 FROM Units u WHERE u.UnitType=AWIP_Civilians.UnitType)
+   OR NOT EXISTS (SELECT 1 FROM Beliefs b WHERE b.BeliefType=AWIP_Civilians.BeliefType)
+   OR EXISTS (SELECT 1 FROM AWIP_Rewards r JOIN Modifiers m USING(ModifierId)
+              WHERE r.BeliefType=AWIP_Civilians.BeliefType
+              AND m.ModifierType='MODIFIER_PLAYER_GRANT_UNIT_IN_CAPITAL');
+
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent)
+SELECT 'AWIP_'||UnitType,'MODIFIER_PLAYER_GRANT_UNIT_IN_CAPITAL',1,1 FROM AWIP_Civilians;
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+SELECT 'AWIP_'||UnitType, 'UnitType', UnitType FROM AWIP_Civilians
+UNION ALL SELECT 'AWIP_'||UnitType, 'Amount','1' FROM AWIP_Civilians
+UNION ALL SELECT 'AWIP_'||UnitType, 'AllowUniqueOverride','false' FROM AWIP_Civilians;
+INSERT INTO AWIP_Rewards SELECT BeliefType, 'AWIP_'||UnitType FROM AWIP_Civilians;
+DROP TABLE temp.AWIP_Civilians;

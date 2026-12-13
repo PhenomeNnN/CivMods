@@ -10,4 +10,4 @@ for (const part of [read("tests/pantheons.lua"),read("InfinitePantheons/AWIP_Gam
     if (lauxlib.luaL_dostring(L,to_luastring(part))!==lua.LUA_OK)
         throw Error(to_jsstring(lua.lua_tostring(L,-1)));
 }
-console.log("Chooser, timing, repeat, final choice and gameplay guards passed.");
+console.log("Ctrl, repeat, immediate confirmation, guards and Prehistoric Era events passed.");

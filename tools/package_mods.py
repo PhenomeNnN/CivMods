@@ -8,7 +8,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "packages"
 BUILDS = {
-    "InfinitePantheons": ("1", "1.0-beta"),
+    "InfinitePantheons": ("2", "1.1-beta"),
     "DistrictResourcesMP": ("2", "0.2.0"),
     "MultiplayerSyncGuard": ("6", "0.6.0"),
 }
